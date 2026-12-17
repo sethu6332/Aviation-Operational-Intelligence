@@ -1,0 +1,111 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.5.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU12",
+      "reportVersionAtImport": {
+        "visual": "2.16.0",
+        "report": "3.5.0",
+        "page": "2.4.0"
+      },
+      "type": "SharedResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU12",
+          "path": "BaseThemes/Fluent2-CY26SU12.json",
+          "type": "BaseTheme"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  },
+  "linguisticSchemaSyncVersion": 2,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "cdabcdabcdabcdab0000",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Flight_Delays_January_2025_BTS"
+              }
+            },
+            "Property": "FlightDate"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cdabcdabcdabcdab0001",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Flight_Delays_January_2025_BTS"
+              }
+            },
+            "Property": "Origin"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cdabcdabcdabcdab0002",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Flight_Delays_January_2025_BTS"
+              }
+            },
+            "Property": "Dest"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "cdabcdabcdabcdab0003",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Flight_Delays_January_2025_BTS"
+              }
+            },
+            "Property": "Reporting_Airline"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

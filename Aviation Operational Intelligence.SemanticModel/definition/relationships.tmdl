@@ -1,0 +1,5 @@
+relationship 4d5c0832-354c-4a91-b71a-6951cc95d37d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Flight_Delays_January_2025_BTS.FlightDate
+	toColumn: LocalDateTable_0f1e5123-348e-4a68-8c67-f2ccc93bbde7.Date
+

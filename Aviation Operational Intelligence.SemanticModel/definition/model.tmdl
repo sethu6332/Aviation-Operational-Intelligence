@@ -1,0 +1,21 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Flight_Delays_January_2025_BTS"]
+
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
+
+ref table Flight_Delays_January_2025_BTS
+ref table DateTableTemplate_7acaf85e-0148-4a23-91a3-0d122ef25e52
+ref table LocalDateTable_0f1e5123-348e-4a68-8c67-f2ccc93bbde7
+
+ref cultureInfo en-IN
+
