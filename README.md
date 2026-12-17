@@ -2,6 +2,12 @@
 
 A Power BI capstone exploring 539,747 scheduled flights in the January 2025 Bureau of Transportation Statistics (BTS) dataset.
 
+## Open the report
+
+Download the [standalone Power BI report](Aviation%20Operational%20Intelligence%20-%20Conditions.pbix) and open it in Power BI Desktop. The January data is included. No refresh is needed for viewing.
+
+For a refresh, extract [the source data](data/January2025.zip) to `C:\Data`. The standalone report retains its original local connection, so use **Change Source** to point it at the extracted CSV.
+
 ## Report pages
 
 | Page | What it covers |
